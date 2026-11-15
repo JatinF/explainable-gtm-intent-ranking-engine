@@ -8,6 +8,6 @@
 - The explanation graph does not call a language model. It repeats computed fields.
 - Fixture bearer tokens authorize nothing outside this process. `SYN-ACC-0100` is hidden from the Northstar analyst.
 - Postgres, Kubernetes, and a CRM were not run.
-- A local Docker build was not run. Image proof has to come from GitHub Actions.
+- A local Docker build was not run. Image proof is GitHub Actions docker-build check 132645618777 in ci run 43659567924 on `546c8a7ad9045500c29bdbb06b3955d2f11b4e5e`. That annotation list was empty.
 - MLflow file-store logging required `MLFLOW_ALLOW_FILE_STORE=true` on MLflow 3.18.
 - scikit-learn 1.5.2 prints `Unknown solver options: iprint` with the installed SciPy. The logistic estimator was not edited.

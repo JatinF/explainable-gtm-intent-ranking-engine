@@ -47,6 +47,8 @@ python -m venv .venv
 
 Local pytest: 14 passed. Ruff was clean. Mypy was clean on 17 source files.
 
+GitHub Actions on `546c8a7ad9045500c29bdbb06b3955d2f11b4e5e`: ci run 43659567924 (test check 132645619015, docker-build check 132645618777), ml-evaluation run 43659567925 (evaluate check 132645618752), and security run 43659567964 (scan check 132645619085). Each annotation list was empty. A local Docker build was not run. The image proof is the docker-build check. The ml-evaluation job wrote a CI-profile file under the runner temp directory and left `benchmarks/latest.json` unchanged.
+
 ## Layout
 
 | Path | Role |
