@@ -1,0 +1,138 @@
+{
+  "dataset_id": "gtm-v1-seed-17",
+  "notice": "SYNTHETIC_GTM_NOT_A_VENDOR_SYSTEM",
+  "deployment": "NO-GO",
+  "profile": "full",
+  "counts": {
+    "accounts": 5000,
+    "contacts": 25000,
+    "events": 500000,
+    "intent_events": 100000,
+    "opportunities": 15000,
+    "documents": 10000
+  },
+  "snapshot_rows": 113850,
+  "seconds": 153.0597192000132,
+  "classifier": {
+    "logistic": {
+      "average_precision": 0.3768778239792795,
+      "brier": 0.18634313985245887,
+      "roc_auc": 0.5756539274592065,
+      "ece": 0.09078467283206568
+    },
+    "lightgbm": {
+      "average_precision": 0.41873043571694873,
+      "brier": 0.1962129636003244,
+      "roc_auc": 0.5155426543954629,
+      "ece": 0.15318577140086775
+    }
+  },
+  "lightgbm_latency_seconds": {
+    "min": 0.001145399990491569,
+    "p50": 0.0015530000091530383,
+    "p95": 0.002590800024336204,
+    "max": 0.003344200027640909,
+    "calls": 200
+  },
+  "average_precision_interval": {
+    "logistic": {
+      "low": 0.346616213324567,
+      "high": 0.41283621540912213,
+      "draws": 200
+    },
+    "lightgbm": {
+      "low": 0.3864684919022561,
+      "high": 0.45349602810431877,
+      "draws": 200
+    },
+    "method": "territory-week block bootstrap",
+    "seed": 17,
+    "draws": 200
+  },
+  "ranking_validation_ndcg_at_10": {
+    "popularity": 0.2775768609647545,
+    "recency": 0.553873338010344
+  },
+  "ranking_test": {
+    "popularity": {
+      "ndcg_at_5": 0.23649573970772164,
+      "ndcg_at_10": 0.26307704031387064,
+      "precision_at_10": 0.27599999999999997,
+      "recall_at_10": 0.05713252926209341
+    },
+    "recency": {
+      "ndcg_at_5": 0.3005323829745483,
+      "ndcg_at_10": 0.29187735141370985,
+      "precision_at_10": 0.287,
+      "recall_at_10": 0.05030974234425312
+    },
+    "lambdamart": {
+      "ndcg_at_5": 0.7,
+      "ndcg_at_10": 0.6850249556470015,
+      "precision_at_10": 0.6779999999999999,
+      "recall_at_10": 0.16193411653431716
+    }
+  },
+  "served_classifier": "lightgbm",
+  "served_ranker": "lambdamart",
+  "baseline_selected_on_validation": "recency",
+  "positive_rate": {
+    "train": 0.21693861693861693,
+    "validation": 0.4212121212121212,
+    "test": 0.22715151515151516
+  },
+  "rows": {
+    "train": 64350,
+    "validation": 24750,
+    "test": 24750
+  },
+  "retrieval": {
+    "queries": 9900,
+    "k": 5,
+    "embedding": "hashed-token-v1",
+    "pretrained_transformer": "not-run",
+    "bm25": {
+      "recall_at_5": 0.00404040404040404,
+      "mrr": 0.001845117845117845
+    },
+    "hashed_embedding": {
+      "recall_at_5": 0.00404040404040404,
+      "mrr": 0.0018451178451178447
+    },
+    "hybrid": {
+      "recall_at_5": 0.00404040404040404,
+      "mrr": 0.0018451178451178447
+    }
+  },
+  "drift": {
+    "method": "mean shift divided by training standard deviation",
+    "feature": "meetings_before",
+    "value": 2.0087484698679794,
+    "hosted_monitor": "not-run"
+  },
+  "attribution_method": "shap.TreeExplainer",
+  "hardware": {
+    "processor": "11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz",
+    "cores": 4,
+    "logical_processors": 8,
+    "free_physical_memory_kb": 7636204,
+    "total_visible_memory_kb": 32916868,
+    "system": "Windows"
+  },
+  "python": "3.12.10",
+  "hosted_llm": "not-run",
+  "pretrained_transformer": "not-run",
+  "postgres": "not-run",
+  "kubernetes": "not-run",
+  "price": "none",
+  "tokens": 0,
+  "hyperparameters": {
+    "n_estimators": 60,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_child_samples": 20,
+    "logreg_C": 1.0,
+    "class_weight": null,
+    "random_state": 17
+  }
+}

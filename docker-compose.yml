@@ -1,0 +1,4 @@
+services:
+  api:
+    build: .
+    command: ["python", "-m", "gtm_intelligence", "gates"]

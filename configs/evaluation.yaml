@@ -1,0 +1,4 @@
+retrieval_k: 5
+bootstrap_draws: 200
+bootstrap_seed: 17
+ndcg_cutoffs: [5, 10]

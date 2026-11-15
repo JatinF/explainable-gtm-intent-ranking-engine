@@ -1,0 +1,9 @@
+{
+  "label": "qualifying meeting in (as_of, as_of + 30 days]",
+  "excluded_from_features": ["label", "latent"],
+  "splits": {
+    "train": "as_of < 2026-07-01",
+    "validation": "2026-07-01 <= as_of < 2026-08-05",
+    "test": "as_of >= 2026-08-05"
+  }
+}

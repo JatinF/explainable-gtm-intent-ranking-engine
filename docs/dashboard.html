@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Synthetic GTM ranking</title>
+<style>
+body { margin: 0; font-family: "Segoe UI", sans-serif; background: #f4f7fb; color: #102033; }
+header { background: #101820; color: white; padding: 24px 32px; }
+header p { color: #d7e2ea; }
+main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 24px; }
+article { background: white; border: 1px solid #e1e8ef; box-shadow: 0 1px 2px #d9e3ec; padding: 16px; }
+.span { grid-column: 1 / -1; }
+h1 { margin: 0 0 8px; font-size: 22px; }
+h2 { margin: 0 0 8px; color: #0f5c6b; font-size: 16px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Synthetic account ranking</h1>
+<p>SYNTHETIC_GTM_NOT_A_VENDOR_SYSTEM · deployment NO-GO</p>
+</header>
+<main>
+<article><h2>Served models</h2>
+<p>Classifier lightgbm</p>
+<p>Ranker lambdamart</p>
+<p>Dataset gtm-v1-seed-17 · profile full</p></article>
+<article><h2>Holdout average precision</h2>
+<p>Logistic 0.3768778239792795</p>
+<p>LightGBM 0.41873043571694873</p></article>
+<article><h2>Holdout NDCG@10</h2>
+<p>Popularity 0.26307704031387064</p>
+<p>Recency 0.29187735141370985</p>
+<p>LambdaMART 0.6850249556470015</p></article>
+<article><h2>Retrieval Recall@5</h2>
+<p>BM25 0.00404040404040404</p>
+<p>Hashed embedding 0.00404040404040404</p>
+<p>Hybrid 0.00404040404040404</p>
+<p>Pretrained transformer not-run</p></article>
+<article class="span"><h2>Not run</h2>
+<p>Hosted language model not-run. Postgres not-run. Kubernetes not-run. CRM not-run. Price none. Tokens 0.</p>
+</article>
+</main>
+</body>
+</html>

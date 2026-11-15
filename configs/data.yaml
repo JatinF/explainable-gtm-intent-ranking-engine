@@ -1,0 +1,14 @@
+# Design target for the full profile. The benchmark JSON records the profile that ran.
+seed: 17
+full_accounts: 5000
+events_per_account: 100
+contacts_per_account: 5
+intent_per_account: 20
+opportunities_per_account: 3
+documents_per_account: 2
+origin: 2026-01-01
+snapshot_start: 2026-04-01
+snapshot_end: 2026-09-02
+label_window_days: 30
+train_before: 2026-07-01
+validation_before: 2026-08-05

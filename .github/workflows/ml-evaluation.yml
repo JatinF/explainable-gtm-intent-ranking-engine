@@ -1,0 +1,16 @@
+name: ml-evaluation
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - run: python scripts/run_benchmark.py --profile ci --output "$RUNNER_TEMP/ci-bench.json"

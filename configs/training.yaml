@@ -1,0 +1,12 @@
+# Frozen before measurement. decision.py is the source of truth.
+seed: 17
+ap_margin: 0.02
+brier_tolerance: 0.01
+ndcg_margin: 0.02
+latency_p95_cap_seconds: 1.0
+n_estimators: 60
+learning_rate: 0.05
+num_leaves: 15
+min_child_samples: 20
+logreg_C: 1.0
+class_weight: null
