@@ -55,6 +55,8 @@ Deployment decision: **NO-GO**.
 
 Postgres, a CRM, Kubernetes, a hosted language model, and a pretrained transformer were not run. MLflow 3.18 wrote a local file store only after `MLFLOW_ALLOW_FILE_STORE=true`. Logistic regression emits `Unknown solver options: iprint` on this SciPy build. The estimator was not changed. Details are in [docs/model-card.md](docs/model-card.md) and [docs/demo.md](docs/demo.md).
 
+This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
