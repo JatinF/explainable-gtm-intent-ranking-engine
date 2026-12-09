@@ -6,16 +6,7 @@ A language-model client is not called. A rank score is not a probability. The pr
 
 ![Synthetic path](docs/diagrams/architecture.svg)
 
-```mermaid
-flowchart LR
-  accounts[Synthetic accounts] --> features[Point in time features]
-  features --> propensity[Calibrated propensity]
-  features --> ranker[Territory ranker]
-  notes[Synthetic notes] --> retrieve[Retrieval]
-  propensity --> cited[Cited explanation]
-  ranker --> cited
-  retrieve --> cited
-```
+![GTM intent ranking: synthetic accounts and notes, point-in-time features, LightGBM propensity, LambdaMART ranker and note retrieval feeding a cited explanation.](docs/diagrams/sketch-architecture.svg)
 
 ## What the measurement decided
 

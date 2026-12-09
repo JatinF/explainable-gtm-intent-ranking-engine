@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="833" viewBox="0 0 1400 833" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="GTM intent ranking: propensity, ranking and cited explanations">
+<title>GTM intent ranking: propensity, ranking and cited explanations</title>
+<rect x="0" y="0" width="1400" height="833" rx="14" fill="#fffdf8"/>
+<path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,171.9 1360.3,246.1 M1359.8,99.3 Q1360.1,172.6 1359.0,245.9 M1360.2,242.5 Q699.5,241.4 38.8,241.9 M1360.3,241.9 Q699.4,243.1 38.6,240.8 M39.6,244.7 Q40.8,171.3 39.9,97.8 M40.4,243.9 Q41.6,171.1 40.2,98.3" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Synthetic data</text>
+<polygon points="350.9,139.2 681.9,138.5 679.7,224.8 348.6,223.7" fill="#ffffff"/>
+<path d="M350.4,140.2 Q517.0,141.0 683.5,139.6 M350.1,140.2 Q516.3,143.1 682.6,140.7 M679.0,138.5 Q679.0,183.0 680.3,227.5 M679.5,137.9 Q680.0,181.6 680.4,225.4 M679.7,224.4 Q514.2,224.4 348.7,223.2 M681.5,222.8 Q515.5,221.1 349.4,223.9 M349.5,226.9 Q350.6,182.1 349.7,137.4 M349.2,226.3 Q349.3,181.1 349.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="515.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Accounts + activity</text>
+<text x="515.0" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">5,000 accounts · 500,000 events</text>
+<text x="515.0" y="203.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">100,000 intent rows</text>
+<polygon points="720.4,139.1 1048.0,139.7 1049.5,224.0 721.8,224.5" fill="#ffffff"/>
+<path d="M718.3,139.0 Q885.8,142.1 1053.3,140.6 M718.6,139.8 Q885.4,140.3 1052.2,139.1 M1049.4,139.0 Q1050.5,181.0 1049.6,223.0 M1049.2,138.9 Q1048.7,180.9 1049.7,223.0 M1051.9,223.4 Q885.5,221.1 719.1,222.9 M1053.5,223.7 Q886.5,225.7 719.4,222.8 M720.7,224.4 Q719.9,182.2 719.0,139.9 M719.2,225.2 Q720.1,182.1 719.0,139.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="885.0" y="170.6" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Account notes</text>
+<text x="885.0" y="195.1" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">10,000 notes</text>
+<path d="M36.0,293.5 Q699.0,294.1 1362.1,294.4 M37.2,293.4 Q699.7,296.8 1362.2,294.4 M1360.7,290.9 Q1360.5,356.5 1359.4,422.1 M1359.0,289.3 Q1358.6,355.4 1359.5,421.6 M1364.8,420.0 Q702.0,420.9 39.2,418.6 M1363.2,418.2 Q700.4,416.3 37.6,419.2 M40.3,422.9 Q41.0,357.5 39.1,292.2 M40.6,422.8 Q41.2,357.0 40.0,291.1" fill="none" stroke="#1c6dd0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="313.8" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600">Features</text>
+<polygon points="534.3,335.0 866.9,333.3 864.6,402.7 535.9,399.6" fill="#d6e6fb"/>
+<path d="M535.4,334.4 Q700.1,337.3 864.8,334.5 M534.8,333.4 Q700.3,330.3 865.7,332.9 M865.1,330.8 Q864.4,367.6 864.9,404.3 M864.4,329.3 Q864.3,366.1 864.5,402.9 M865.2,401.8 Q699.1,400.8 533.0,400.8 M866.9,400.7 Q700.6,400.6 534.2,400.9 M534.9,402.3 Q533.8,368.3 533.9,334.3 M534.9,403.5 Q535.1,368.4 535.1,333.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="356.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Point-in-time features</text>
+<text x="700.0" y="380.6" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">no future leakage</text>
+<path d="M36.9,471.0 Q699.7,472.3 1362.6,470.4 M37.8,471.0 Q700.8,471.1 1363.7,471.8 M1360.0,468.9 Q1360.0,541.8 1359.9,614.7 M1361.0,468.9 Q1361.7,542.3 1360.8,615.6 M1363.0,611.8 Q699.2,614.7 35.4,612.5 M1361.7,611.7 Q699.1,610.1 36.6,613.3 M40.4,612.5 Q39.6,540.8 40.8,469.0 M41.0,613.0 Q41.6,541.1 40.0,469.1" fill="none" stroke="#2f9e44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="490.9" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600">Served models and retrieval</text>
+<polygon points="163.6,510.6 495.1,510.2 493.8,593.9 165.9,592.7" fill="#d5f0da"/>
+<path d="M161.7,510.5 Q329.4,508.1 497.0,510.9 M163.9,511.5 Q330.8,509.4 497.8,510.0 M494.5,509.9 Q494.0,554.3 494.8,598.7 M494.5,510.0 Q494.8,553.9 495.9,597.9 M495.8,594.5 Q329.8,594.2 163.8,595.6 M496.0,593.7 Q330.8,591.5 165.6,593.7 M165.1,597.4 Q164.9,553.1 164.5,508.7 M164.4,595.6 Q163.7,552.1 164.3,508.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="330.0" y="533.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Calibrated propensity</text>
+<text x="330.0" y="557.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">LightGBM · AP 0.419</text>
+<text x="330.0" y="574.3" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">vs logistic 0.377</text>
+<polygon points="534.2,510.1 866.0,510.0 865.0,593.4 534.4,592.7" fill="#d5f0da"/>
+<path d="M534.5,511.0 Q699.4,513.5 864.4,510.8 M533.1,511.6 Q699.0,513.2 864.9,510.9 M865.4,510.4 Q864.6,553.9 864.7,597.4 M865.3,509.1 Q865.8,552.4 864.7,595.7 M864.7,593.9 Q697.9,592.4 531.1,595.4 M865.7,594.2 Q698.6,594.4 531.5,594.2 M534.5,596.3 Q534.7,552.7 536.0,509.2 M536.0,594.9 Q535.1,551.4 534.7,508.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="533.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Territory ranker</text>
+<text x="700.0" y="557.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">LambdaMART · NDCG@10 0.685</text>
+<text x="700.0" y="574.3" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">vs recency 0.292</text>
+<polygon points="904.9,510.9 1233.8,510.9 1233.0,593.7 903.4,594.2" fill="#d6e6fb"/>
+<path d="M904.4,510.3 Q1069.8,512.1 1235.3,510.9 M905.2,511.4 Q1070.6,510.0 1235.9,510.6 M1235.5,507.3 Q1233.9,551.6 1234.0,596.0 M1235.3,507.5 Q1235.4,550.9 1235.7,594.4 M1237.7,595.4 Q1069.8,594.3 901.8,595.5 M1237.4,594.0 Q1069.0,594.8 900.6,593.8 M905.1,595.3 Q905.2,551.6 905.3,507.9 M903.9,595.7 Q904.8,551.6 905.5,507.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1070.0" y="541.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Retrieval</text>
+<text x="1070.0" y="566.0" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">BM25 · hashed embedding · hybrid</text>
+<polygon points="535.6,680.9 865.9,681.6 863.3,748.8 535.9,748.6" fill="#fde0cf"/>
+<path d="M532.0,682.4 Q700.4,684.3 868.9,683.0 M532.3,683.0 Q700.1,680.9 868.0,681.9 M865.1,678.6 Q864.3,714.5 864.0,750.5 M865.4,680.1 Q865.0,715.5 864.5,751.0 M867.7,749.1 Q701.7,752.8 535.6,750.7 M866.8,750.5 Q701.2,751.4 535.6,749.6 M534.4,750.8 Q535.1,714.8 534.2,678.9 M534.2,751.3 Q535.0,715.5 535.0,679.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="704.9" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Cited explanation</text>
+<text x="700.0" y="729.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">scores + note citations</text>
+<path d="M563.4,231.3 Q612.1,278.0 659.5,326.1 M563.8,230.7 Q611.7,278.3 659.3,326.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M647.1,322.8 Q653.1,324.9 659.1,327.0 M646.9,322.8 Q653.3,325.0 659.7,327.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M655.2,314.4 Q657.6,320.6 660.0,326.8 M655.2,314.3 Q657.1,320.4 659.1,326.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M909.1,231.3 Q977.2,367.5 1045.3,503.6 M909.0,230.6 Q976.6,368.0 1046.2,504.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1035.4,496.3 Q1040.7,500.1 1046.0,503.9 M1034.9,496.1 Q1040.2,500.1 1045.6,504.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1045.3,490.5 Q1045.6,497.0 1046.0,503.6 M1045.3,490.7 Q1045.6,497.5 1045.8,504.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M619.3,407.6 Q523.9,456.6 427.6,503.7 M618.6,407.5 Q523.7,456.5 428.1,503.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M435.8,494.0 Q431.7,498.8 427.5,503.6 M435.1,493.4 Q431.2,498.6 427.2,503.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M440.6,504.0 Q434.2,503.9 427.7,503.8 M440.5,503.6 Q434.0,503.6 427.4,503.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.6,407.4 Q699.8,455.7 700.0,504.1 M699.6,407.6 Q699.7,455.7 699.7,503.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M694.7,492.5 Q697.6,497.9 700.3,503.5 M694.5,492.5 Q697.3,498.2 700.0,504.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M705.6,492.5 Q702.9,498.3 700.3,504.2 M705.4,491.8 Q702.5,497.9 699.7,503.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M441.2,601.9 Q524.9,638.9 608.4,676.0 M440.7,601.0 Q524.2,639.2 608.6,675.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M595.3,675.9 Q601.6,675.7 607.9,675.4 M595.4,675.7 Q601.6,675.7 607.8,675.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M599.7,665.5 Q604.0,670.3 608.3,675.2 M599.7,666.1 Q604.0,671.1 608.3,676.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M699.6,601.3 Q700.3,638.6 700.6,675.9 M699.4,601.6 Q700.1,638.6 700.2,675.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M694.5,664.3 Q697.1,669.8 699.8,675.2 M694.3,664.1 Q697.0,670.0 699.7,675.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M705.7,663.7 Q703.0,669.6 700.4,675.5 M705.4,663.7 Q702.8,669.5 700.2,675.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M959.3,601.2 Q875.2,638.0 791.5,675.5 M959.9,601.2 Q875.3,637.1 791.7,675.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="True" opacity="1.0"/>
+<path d="M799.9,665.3 Q795.6,670.4 791.4,675.5 M800.6,665.9 Q796.4,671.0 792.3,676.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M804.5,676.5 Q798.3,675.8 792.0,675.2 M804.7,676.0 Q798.2,675.7 791.7,675.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="875.6" y="623.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">Recall@5 0.004</text>
+<text x="40.0" y="797.8" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Retrieval over all 10,000 notes rarely finds the account note. Deployment decision NO-GO.</text>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">GTM intent ranking: propensity, ranking and cited explanations</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">SYNTHETIC_GTM_NOT_A_VENDOR_SYSTEM. Dataset gtm-v1-seed-17. No language model is called. A rank score is not a probability.</text>
+</svg>
