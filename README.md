@@ -57,6 +57,15 @@ Postgres, a CRM, Kubernetes, a hosted language model, and a pretrained transform
 
 This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
 
+### To reach GO
+
+Each item is a gate this repository has not passed yet. Tick it only with a recorded run.
+
+- [ ] Run against Postgres and a CRM instead of synthetic files.
+- [ ] Deploy on Kubernetes.
+- [ ] Run a pretrained sentence transformer and raise note Recall@5 above 0.004.
+- [ ] Generate explanations with a hosted language model and check every citation.
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
